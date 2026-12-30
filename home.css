@@ -1,0 +1,86 @@
+
+.opening{display:grid;grid-template-columns:47% 47%;justify-content:space-between;padding-top:6.7vw;padding-bottom:7vw}
+h1{font-size:6.65vw;margin:.33em 0 .76em;line-height:.96}.left p{max-width:29ch}
+.choice{border-top:var(--edge)}.choice:last-child{border-bottom:var(--edge)}
+.choice>button{display:flex;align-items:center;width:100%;justify-content:space-between;font-size:2.55vw;letter-spacing:-.05em;padding:1.55vw 0;font-weight:510}
+.choice>button:after{content:'+';font-size:1.15em;font-weight:350;line-height:1}.choice>button[aria-expanded=true]:after{content:'−'}
+.choice>button[aria-expanded=true]{font-weight:690}
+.answer{padding-bottom:2.2vw}.answer p{font-size:1.1em;margin-bottom:1.25em;max-width:31ch}
+#work{padding-top:2.5vw;padding-bottom:5.5vw}
+.mast{display:flex;justify-content:space-between;align-items:baseline;border-bottom:var(--edge);padding-bottom:1.6vw}
+.mast h2{font-size:3.5vw}
+.exhibit{display:grid;grid-template-columns:37% 59%;align-items:center;gap:4%;padding:3vw 0}
+#story h2{font-size:4.7vw;margin:.4em 0 .85em;text-wrap:balance}
+#story p{font-size:1.15vw;max-width:31ch;margin-bottom:1.7em}
+#story small{color:var(--gold)}.feature{position:relative;display:block;width:100%;overflow:hidden}
+.feature img{width:100%;display:block;object-fit:contain;aspect-ratio:1.777;object-position:center;transition:scale .45s}
+.feature:hover img{scale:1.025}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw}
+.tabs button{display:flex;align-items:center;gap:1.1vw;border-top:var(--edge);padding-top:1.3vw;color:#b1b1a9}
+.tabs button[aria-pressed=true]{color:#f8f5ed}
+body:has(#amber[data-target="projects"]) .tabs button[aria-pressed=true]{border-top-color:transparent}
+.tabs img{display:block;width:5.7vw;aspect-ratio:1.43;object-fit:cover;object-position:95% center}
+.tabs span{font-size:1.45vw;font-weight:510}.tabs small{display:block;font-size:.75vw}
+#prices{padding-top:4.2vw;padding-bottom:5.7vw}
+#prices>h2{font-size:7.1vw;margin:0 0 .58em}
+.spread{display:grid;grid-template-columns:34% 59%;justify-content:space-between;border-top:2px solid;padding-top:2.5vw}
+.menu button{display:flex;width:100%;align-items:center;gap:1.4vw;border-bottom:var(--edge);padding:1.4vw 0;font-size:2vw;letter-spacing:-.05em}
+.menu button em{font-size:.77em;letter-spacing:0}.menu button[aria-pressed=true]{font-weight:690}
+.menu button[aria-pressed=true] em{background:var(--gold);border-radius:100%}
+.menu button em{width:2em;height:2em;display:grid;place-items:center}
+#sheet{padding-top:1vw}#sheet h2{font-size:7.9vw;letter-spacing:-.08em;margin:.14em 0 .55em}
+#sheet p{max-width:39ch;margin:1.2em 0}.terms{margin-top:2.3em;max-width:39ch}
+
+#about{display:grid;grid-template-columns:46% 49%;justify-content:space-between;align-items:center;padding-block:8vw}
+#about h2{font-size:4.7vw}#about h2 em{display:block}
+
+h1{margin-bottom:max(74px,.88em)}
+.answer{padding-bottom:64px}.opening{padding-bottom:4vw}
+#work{padding-top:5vw}.mast h2{font-size:4.5vw}
+#story h2{margin-bottom:max(72px,1.08em)}#story p{font-size:clamp(16px,1.25vw,24px)}
+.exhibit{padding-bottom:76px}.tabs small{font-size:clamp(11px,.8vw,16px)}
+#sheet h2{margin-bottom:max(76px,.8em)}
+#prices>h2{font-size:5.7vw}
+#about h2{margin-bottom:0}#about p{margin-bottom:1.55em}
+#amber{pointer-events:none;position:absolute;inset:0;display:block;width:100%;height:100%;z-index:4;overflow:hidden}
+body:has(dialog[open]) #amber{visibility:hidden}
+#motion{min-height:40px}
+@media(min-width:751px) and (max-width:1000px){.opening{padding-top:5vw}.tabs span{font-size:16px}.tabs small{font-size:10px}.menu button{font-size:2.2vw}.answer p{font-size:16px}}
+@media(max-width:750px){
+.opening{display:block;padding:32px var(--pad) 14px}.left p{max-width:36ch;margin:0 0 28px}h1{font-size:11.5vw;line-height:.99;margin:.36em 0 36px}h1 br:first-child{display:none}.choice>button{padding:16px 0;font-size:6.4vw}.answer{padding:0 6px 56px 0}.answer p{font-size:16px;margin-bottom:16px}
+#work{padding:40px var(--pad) 48px}.mast h2{font-size:8.6vw}.mast small{display:none}.mast{padding-bottom:18px}.exhibit{display:flex;flex-direction:column;gap:24px;align-items:stretch;padding:24px 0 60px}
+#story h2{font-size:10vw;margin:.3em 0 56px}#story p{font-size:15px;margin-bottom:20px;max-width:34ch}
+.feature img{width:100%;display:block;aspect-ratio:1.777}.tabs{gap:3vw}.tabs button{padding-top:12px;display:block}.tabs img,.tabs small{display:none}.tabs span{font-size:3.55vw}
+#prices{padding-block:44px 50px}#prices>h2{font-size:10vw;line-height:1.06}
+.spread{display:flex;flex-direction:column;gap:30px;padding:0}.menu{display:flex;justify-content:space-between;gap:6px}
+.menu button{font-size:3.85vw;display:block;width:auto;padding:16px 0}.menu button em{display:none}.menu button[aria-pressed=true]{border-bottom:3px solid var(--gold)}
+#sheet h2{font-size:13vw;margin-bottom:64px}#sheet p{font-size:16px}.terms{margin:0}.spread aside{display:contents}.terms{order:4}
+#about{display:block;padding-block:46px 62px}#about h2{font-size:9.5vw}
+}
+@media(prefers-reduced-motion:reduce){.feature:hover img{scale:1}}
+
+
+.opening,#work,#prices,#about{width:100%;padding-inline:6vw;border:0}
+.opening{font-weight:400;letter-spacing:0}
+.opening h1{font-size:6.65vw;margin-top:.33em}
+.opening h1,#work h2,#prices h2,#about h2{font-weight:560;letter-spacing:-.06em}
+.opening small,#work small,#prices small,#about small{font-size:clamp(12px,.96vw,19px);font-weight:530;letter-spacing:.08em;text-transform:uppercase}
+#work .tabs small{font-size:clamp(11px,.8vw,16px)}
+#work .tabs button,.menu button,.choice button{text-align:left}
+#work .tabs button:hover,.menu button:hover,.choice button:hover{text-decoration:underline;text-underline-offset:.2em}
+#work .tabs button{min-height:44px}
+#work .tabs button[aria-pressed=true]{color:#f8f5ed}
+#sheet .actions{justify-content:flex-start}
+.menu button[aria-pressed=true] em{color:#191c1e}
+#about h2{margin-top:.25em}
+#about .link{margin-top:.5em}
+#story{scroll-margin-top:12px}
+#sheet mark{white-space:nowrap}
+#prices .menu button{min-height:44px}
+@media(max-width:750px){
+.opening h1{font-size:11.5vw}
+#about p{margin-top:20px}
+#work .tabs span{font-size:clamp(12px,3.55vw,20px)}
+.menu button{font-size:clamp(13px,3.7vw,21px)}
+#prices .menu{flex-wrap:wrap}
+}

@@ -1,0 +1,42 @@
+
+:root{--pad:6vw;--edge:1px solid var(--line)}
+body{position:relative}
+header{border-bottom:var(--edge);padding-inline:6vw}
+section,footer,.next{width:88%}
+h1,h2{font-weight:560;letter-spacing:-.06em}
+em{font-size:1.075em}
+.night,.p-portfolio #work,.case.feature,#contact{
+ --paper:#191c1e;--ink:#f8f5ed;--line:#ffffff42;--edge:1px solid var(--line);
+ background:var(--paper);color:var(--ink)
+}
+.p-portfolio #work,.case.feature,#contact{width:100%;padding-inline:6vw}
+.dark :is(.night,.p-portfolio #work,.case.feature,#contact){background:#101315}
+.pill,.btn{display:inline-block;background:var(--ink);color:var(--paper);padding:.85em 1.45em;border-radius:4em;font-size:clamp(14px,1.1vw,21px);line-height:1.28;font-weight:520;white-space:nowrap}
+.night .pill,#contact .btn,.pill:hover,.btn:hover{background:var(--gold);color:#191c1e;text-decoration:none}
+.night .pill:hover,#contact .btn:hover{background:#f8f5ed}
+mark{position:relative;color:inherit;background:none;isolation:isolate;white-space:nowrap}mark:before{content:'';position:absolute;inset:43% -.11em 8%;z-index:-1;background:linear-gradient(176deg,#ffae2417,#f7b73978,#f7b73925);clip-path:polygon(2% 20%,98% 0,97% 21%,100% 34%,97% 85%,18% 100%,0 92%,2% 74%,0 54%)}
+
+#amber{pointer-events:none;position:absolute;inset:0;display:block;width:100%;height:100%;z-index:4;overflow:hidden}
+#amber path{fill:none;stroke:var(--gold);stroke-width:clamp(2px,.2vw,3px);stroke-linecap:round;stroke-linejoin:round}
+body:has(dialog[open]) #amber{visibility:hidden}
+#motion{min-height:44px;text-align:left}
+.mark{margin:0}
+[data-ink]{padding-bottom:clamp(54px,5vw,86px);margin-bottom:0!important;align-self:start}
+.intro h1,.connect h1{align-self:center}
+#contact h2,.error h1,.profile h1{align-self:center}
+.profile{gap:1em}
+#contact p,.error p{margin-top:0}
+.caption{padding-top:0}
+.p-portfolio article .plate>p{margin-bottom:0}
+.p-portfolio .plate>p[data-ink]{padding-bottom:60px}
+.p-portfolio .toc a{color:inherit}
+#prices.split h2 .mark,.p-index #scope .amount.mark{font:600 1em/1.1 Onest,Arial,sans-serif}
+.pill:focus-visible{outline-color:var(--ink)}
+.barber-prices{width:100%;border-collapse:collapse;font-size:clamp(14px,1.1vw,19px);font-variant-numeric:tabular-nums}
+.barber-prices :is(th,td){text-align:right;padding:.45em 0;border-bottom:var(--edge)}
+.barber-prices th:first-child,.barber-prices caption{text-align:left}
+.barber-prices caption{margin-bottom:.55em}
+#motion:hover{text-decoration:underline}
+@media(max-width:900px){header{padding-inline:4vw}.logo{width:clamp(108px,32vw,150px)}}
+@media(max-width:365px){header{padding-inline:3vw}.pill,.btn{font-size:13px;padding-inline:1.14em}.caption{display:grid}}
+@media(max-width:720px){.split,.intro,.connect,.bridge,.case,.extra{row-gap:16px}.case h1{margin-top:.2em}.profile{gap:0}}
